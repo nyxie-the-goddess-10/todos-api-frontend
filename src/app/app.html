@@ -1,0 +1,23 @@
+<div class="container">
+  <h1>Todo App</h1>
+
+  <div class="inputs">
+    <input [(ngModel)]="todoTask" placeholder="Enter task" />
+    <button (click)="postTodo()">Add</button>
+  </div>
+
+  <div class="tabs">
+    <button [class.active]="activeTab === 'all'" (click)="activeTab = 'all'">All Tasks</button>
+    <button [class.active]="activeTab === 'incomplete'" (click)="activeTab = 'incomplete'">Incomplete</button>
+    <button [class.active]="activeTab === 'complete'" (click)="activeTab = 'complete'">Complete</button>
+  </div>
+
+  <div class="todo-grid">
+    @for (todo of filteredTodos(); track todo.id) {
+      <div class="todo-box" [class.done]="todo.done" (click)="toggleDone(todo)">
+        <span>{{ todo.task }}</span>
+        <button class="delete-btn" (click)="$event.stopPropagation(); deleteTodoItem(todo.id)">✕</button>
+      </div>
+    }
+  </div>
+</div>

@@ -1,0 +1,113 @@
+.container {
+  max-width: 700px;
+  margin: 2rem auto;
+  font-family: sans-serif;
+  text-align: center;
+}
+
+h1 {
+  color: #f0f0f0;
+  margin-bottom: 1rem;
+}
+
+.inputs {
+  display: flex;
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+  justify-content: center;
+}
+
+input {
+  padding: 0.5rem;
+  border: 1px solid #ccc;
+  border-radius: 12px;
+  flex: 1;
+  font-size: 1rem;
+}
+
+.tabs {
+  display: flex;
+  gap: 0.5rem;
+  margin-bottom: 1rem;
+  justify-content: center;
+}
+
+.tabs button {
+  background: #e0e0e0;
+  color: #333;
+  padding: 0.5rem 1.5rem;
+  border: none;
+  border-radius: 12px;
+  cursor: pointer;
+}
+
+.tabs button.active {
+  background: #4f46e5;
+  color: white;
+}
+
+.todo-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  justify-content: center;
+}
+
+.todo-box {
+  width: 120px;
+  height: 120px;
+  background: #f0f0f0;
+  border: 2px solid #ccc;
+  border-radius: 16px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  cursor: pointer;
+  padding: 0.5rem;
+  position: relative;
+  transition: border-color 0.3s, background 0.3s;
+}
+
+.todo-box:not(.done):hover {
+  background: white;
+  border-color: #aaa;
+}
+
+.todo-box.done {
+  border-color: #4caf50;
+  background: #f9f9f9;
+  color: #333;
+}
+
+.delete-btn {
+  position: absolute;
+  top: 4px;
+  right: 4px;
+  background: transparent;
+  border: none;
+  color: #999;
+  cursor: pointer;
+  font-size: 0.75rem;
+  padding: 0;
+}
+
+.delete-btn:hover {
+  color: red;
+  background: transparent;
+}
+
+button {
+  padding: 0.5rem 1rem;
+  border: none;
+  border-radius: 12px;
+  background: #4f46e5;
+  color: white;
+  font-size: 1rem;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #4338ca;
+}
